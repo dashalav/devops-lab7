@@ -2,7 +2,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 
 def get_message():
-    return "Broken message"
+    return "Hello from Python Docker app!"
 
 
 class Handler(BaseHTTPRequestHandler):
